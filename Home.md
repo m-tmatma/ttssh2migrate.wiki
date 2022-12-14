@@ -5,3 +5,6 @@ Welcome to the ttssh2migrate wiki!
 
 サンプルプロジェクト (GitHub Actions によるビルド) (デフォルトブランチ develop)
 * https://github.com/m-tmatma/ttssh2-work2
+
+GitHub Actions でのビルドのための修正
+* https://github.com/m-tmatma/ttssh2-work2/compare/main...develop
