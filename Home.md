@@ -13,3 +13,6 @@ GitHub Actions でのビルドのための修正
 GitHub への移行を提案中
 * https://osdn.net/projects/ttssh2/forums/5840/47535/
 * https://ja.osdn.net/projects/ttssh2/lists/archive/dev/2022-December/000488.html
+
+TeraTermProject のプロジェクトリスト
+* https://github.com/orgs/TeraTermProject/repositories
